@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" fill="#f7faf7"/>
+<style>.box{fill:#fff;stroke:#43815b;stroke-width:2}.head{fill:#176b4b}.t{font:16px Arial;fill:#20392b}.h{font:bold 18px Arial;fill:#fff}.small{font:14px Arial;fill:#20392b}.line{stroke:#668a70;stroke-width:3;fill:none}.rel{font:bold 14px Arial;fill:#176b4b}</style>
+<rect class="box" x="70" y="80" width="260" height="230" rx="12"/><path class="head" d="M82 80h236a12 12 0 0 1 12 12v40H70V92a12 12 0 0 1 12-12"/><text class="h" x="190" y="115" text-anchor="middle">USERS</text>
+<text class="t" x="95" y="165">🔑 id (PK)</text><text class="t" x="95" y="198">full_name</text><text class="t" x="95" y="231">email (UNIQUE)</text><text class="t" x="95" y="264">role</text><text class="t" x="95" y="293">created_at</text>
+<rect class="box" x="670" y="80" width="260" height="200" rx="12"/><path class="head" d="M682 80h236a12 12 0 0 1 12 12v40H670V92a12 12 0 0 1 12-12"/><text class="h" x="800" y="115" text-anchor="middle">CATEGORIES</text>
+<text class="t" x="695" y="165">🔑 id (PK)</text><text class="t" x="695" y="198">name (UNIQUE)</text><text class="t" x="695" y="231">description</text>
+<rect class="box" x="365" y="350" width="290" height="220" rx="12"/><path class="head" d="M377 350h266a12 12 0 0 1 12 12v40H365V362a12 12 0 0 1 12-12"/><text class="h" x="510" y="385" text-anchor="middle">REPORTS</text>
+<text class="t" x="390" y="435">🔑 id (PK)</text><text class="t" x="390" y="465">user_id (FK, NULL)</text><text class="t" x="390" y="495">category_id (FK)</text><text class="t" x="390" y="525">location, description, status</text><text class="t" x="390" y="552">created_at, updated_at</text>
+<path class="line" d="M250 310V330H430V350"/><text class="rel" x="275" y="326">1 : N</text>
+<path class="line" d="M750 280V315H590V350"/><text class="rel" x="675" y="305">1 : N</text>
+</svg>

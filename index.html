@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lagjja Ime - platformë për raportimin e problemeve në lagje.">
+  <meta name="theme-color" content="#176b4b">
+  <title>Lagjja Ime | Raporto një problem</title>
+  <link rel="icon" href="assets/images/lagjja-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Kalo te përmbajtja</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigimi kryesor">
+      <a class="brand" href="#home" aria-label="Lagjja Ime - ballina">
+        <img src="assets/images/lagjja-icon.svg" alt="" width="42" height="42">
+        <span>Lagjja<span class="brand-light">Ime</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Hap menynë">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Ballina</a>
+        <a href="#how">Si funksionon</a>
+        <a href="#report">Raporto</a>
+        <a href="#reports">Raportimet</a>
+        <a class="nav-cta" href="#report">Raporto problemin</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="pulse"></span> Së bashku për një lagje më të mirë</span>
+          <h1>Një lagje më e mirë <em>fillon me ty.</em></h1>
+          <p>Vëre një problem në lagjen tënde? Raporto gropat, ndriçimin e dëmtuar apo mbeturinat dhe ndihmo që hapësira jonë të bëhet më e sigurt dhe më e pastër.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#report">Raporto një problem <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#how">Mëso si funksionon</a>
+          </div>
+          <div class="hero-note"><span class="check-icon">✓</span> Raportim i thjeshtë • Për komunitetin • Falas</div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/images/neighborhood.svg" alt="Ilustrim i një lagjeje të gjelbër me shtëpi, rrugë dhe pemë">
+          <div class="art-tag tag-top"><span>🌱</span><span><b>Ide të vogla</b><small>Ndryshime të mëdha</small></span></div>
+          <div class="art-tag tag-bottom"><span class="tag-number">01</span><span><b>Fillo sot</b><small>Raporto problemin</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-wrap container" aria-label="Statistikat e raportimeve">
+      <div class="stat-card"><span class="stat-icon">📋</span><div><strong id="stat-total">0</strong><small>Raportime gjithsej</small></div></div>
+      <div class="stat-card"><span class="stat-icon">🛣️</span><div><strong id="stat-roads">0</strong><small>Probleme me rrugë</small></div></div>
+      <div class="stat-card"><span class="stat-icon">💡</span><div><strong id="stat-light">0</strong><small>Probleme me ndriçim</small></div></div>
+      <div class="stat-card"><span class="stat-icon">♻️</span><div><strong id="stat-waste">0</strong><small>Probleme me mbeturina</small></div></div>
+    </section>
+
+    <section class="section how-section" id="how">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">E lehtë dhe e shpejtë</span>
+          <h2>Si funksionon?</h2>
+          <p>Vetëm tre hapa për të ndihmuar lagjen tënde.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-no">01</span><div class="step-emoji">👀</div><h3>Identifiko problemin</h3><p>Vëre një problem në rrugë, ndriçim ose te pastërtia e lagjes.</p></article>
+          <article class="step-card"><span class="step-no">02</span><div class="step-emoji">✍️</div><h3>Plotëso raportimin</h3><p>Zgjidh kategorinë, shkruaj lokacionin dhe përshkruaj problemin.</p></article>
+          <article class="step-card"><span class="step-no">03</span><div class="step-emoji">🌿</div><h3>Ndihmo komunitetin</h3><p>Raportimi ruhet në listë dhe mund të përcillet nga vizitorët.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section report-section" id="report">
+      <div class="container report-layout">
+        <div class="report-intro">
+          <span class="eyebrow">Zëri yt ka rëndësi</span>
+          <h2>Raporto një problem në lagje</h2>
+          <p>Plotëso formularin me informata sa më të qarta. Mos përfshi të dhëna personale ose informata private.</p>
+          <div class="tip-box"><span>💡</span><p><b>Këshillë:</b> Përshkruaj vendndodhjen sa më saktë, p.sh. “Rruga kryesore, pranë shkollës”.</p></div>
+          <img class="report-illustration" src="assets/images/reporting.svg" alt="Ilustrim i një personi duke plotësuar një raportim">
+        </div>
+        <form class="report-form" id="report-form" novalidate>
+          <div class="form-top"><span class="form-icon">✎</span><div><h3>Formulari i raportimit</h3><p>Fushat me * janë të detyrueshme.</p></div></div>
+          <input type="hidden" id="editing-id" value="">
+          <label for="category">Kategoria <span>*</span></label>
+          <select id="category" required>
+            <option value="">Zgjidh kategorinë</option>
+            <option value="Gropa në rrugë">🛣️ Gropa në rrugë</option>
+            <option value="Ndriçimi publik">💡 Ndriçimi publik</option>
+            <option value="Mbeturina">♻️ Mbeturina</option>
+            <option value="Tjetër">📌 Tjetër</option>
+          </select>
+          <label for="location">Lokacioni <span>*</span></label>
+          <input id="location" type="text" maxlength="120" placeholder="P.sh. Rruga e shkollës..." required>
+          <label for="description">Përshkrimi i problemit <span>*</span></label>
+          <textarea id="description" rows="5" maxlength="1000" placeholder="Përshkruaj problemin me pak fjalë..." required></textarea>
+          <div class="field-hint"><span id="char-count">0</span>/1000 karaktere</div>
+          <div class="form-actions"><button class="btn btn-primary" type="submit" id="submit-btn">Dërgo raportimin <span aria-hidden="true">→</span></button><button class="btn btn-ghost cancel-edit" type="button" id="cancel-edit" hidden>Anulo ndryshimin</button></div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <p class="privacy-note">Të dhënat ruhen në këtë pajisje në versionin demonstrues.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section reports-section" id="reports">
+      <div class="container">
+        <div class="reports-heading">
+          <div><span class="eyebrow">Zëri i komunitetit</span><h2>Raportimet e fundit</h2><p>Shiko dhe menaxho raportimet e regjistruara.</p></div>
+          <span class="count-pill"><span id="report-count">0</span> raportime</span>
+        </div>
+        <div class="tools-bar">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Kërko sipas lokacionit ose përshkrimit..." aria-label="Kërko raportime"></label>
+          <label class="filter-box"><span class="sr-only">Filtro sipas kategorisë</span><select id="filter"><option value="all">Të gjitha kategoritë</option><option value="Gropa në rrugë">Gropa në rrugë</option><option value="Ndriçimi publik">Ndriçimi publik</option><option value="Mbeturina">Mbeturina</option><option value="Tjetër">Tjetër</option></select></label>
+        </div>
+        <div class="reports-list" id="reports-list" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state"><span>🌳</span><h3>Ende nuk ka raportime</h3><p>Raportimi yt i parë mund të jetë këtu. Fillo duke plotësuar formularin.</p><a class="btn btn-primary" href="#report">Krijo raportimin e parë</a></div>
+        <p class="storage-note" id="storage-note">Raportimet ruhen lokalisht në shfletuesin tënd.</p>
+      </div>
+    </section>
+
+    <section class="closing-cta"><div class="container closing-inner"><div><span class="eyebrow">Ndryshimi fillon nga ne</span><h2>Një komunitet i kujdesshëm ndërton një lagje më të mirë.</h2></div><a class="btn btn-light" href="#report">Bëhu pjesë e ndryshimit ↗</a></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><img src="assets/images/lagjja-icon.svg" alt="" width="36" height="36"><span>Lagjja<span class="brand-light">Ime</span></span></a><p>Projekt edukativ për raportimin e problemeve në lagje.</p><a href="#home">Kthehu lart ↑</a></div><div class="container copyright">© <span id="year"></span> Lagjja Ime. Projekt shkollor.</div></footer>
+</body>
+</html>

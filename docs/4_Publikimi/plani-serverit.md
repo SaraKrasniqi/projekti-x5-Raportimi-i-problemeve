@@ -1,0 +1,2 @@
+# Plani i komponentëve të serverit
+Versioni statik përdor localStorage dhe nuk kërkon server aplikativ. Për versionin me databazë, Apache pranon kërkesat HTTP, PHP kontrollon të dhënat dhe komunikon me MySQL përmes PDO. Tabelat `users`, `categories`, `reports` lidhen me FK. API aktuale demonstron GET dhe POST. Për publikim real kërkohen autentikimi/autorizimi, validim server-side, CSRF, rate limiting, HTTPS, backup dhe logim. Rollback: rikthim te commit-i stabil dhe rikthim backup-it të databazës nëse migrimi e dëmtoi.
